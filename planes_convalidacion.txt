@@ -1,0 +1,50 @@
+=========================================
+ID del Plan: 001
+Carrera: Ingeniería Informática
+Duración: Curso completo
+Asignaturas de origen:
+ - Matemáticas I
+ - Programación I
+ - Física I
+Asignaturas de destino:
+ - Álgebra
+ - Introducción a la Programación
+ - Fundamentos de Física
+=========================================
+ID del Plan: 002
+Carrera: Administración de Empresas
+Duración: Cuatrimestre
+Asignaturas de origen:
+ - Contabilidad Financiera
+ - Economía General
+ - Marketing Básico
+Asignaturas de destino:
+ - Introducción a la Contabilidad
+ - Fundamentos de Economía
+ - Principios de Marketing
+=========================================
+ID del Plan: 003
+Carrera: Ingeniería Mecánica
+Duración: Curso completo
+Asignaturas de origen:
+ - Cálculo Avanzado
+ - Termodinámica
+ - Mecánica de Fluidos
+Asignaturas de destino:
+ - Cálculo Diferencial e Integral
+ - Fundamentos de Termodinámica
+ - Hidráulica y Neumática
+=========================================
+ID del Plan: 004
+Carrera: Medicina
+Duración: Curso completo
+Asignaturas de origen:
+ - Anatomía Humana
+ - Fisiología General
+ - Farmacología
+Asignaturas de destino:
+ - Fundamentos de Anatomía
+ - Principios de Fisiología
+ - Introducción a la Farmacología
+=========================================
+

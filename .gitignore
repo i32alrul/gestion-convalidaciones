@@ -1,0 +1,5 @@
+*.o
+*.exe
+inscripcion.txt
+temp.txt
+.vscode/
